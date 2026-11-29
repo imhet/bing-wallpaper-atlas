@@ -14447,5 +14447,50 @@
    "树木",
    "历史建筑"
   ]
+ },
+ {
+  "id": "en-gb-2026-11-29",
+  "market": "en-gb",
+  "date": "2026-11-29",
+  "urlbase": "/th?id=OHR.SommaroyBridge_EN-GB9867775795",
+  "imageKey": "SommaroyBridge",
+  "title": "Skimming the sea",
+  "desc": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)",
+  "location": [
+   "Sommarøy Bridge from above",
+   "Tromso",
+   "Norway"
+  ],
+  "region": "挪威",
+  "photographer": "Roberto Moiola",
+  "gallery": "Sysaworld/Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Sommar%C3%B8y+Norway&form=hpcapt&filters=HpDate%3a%2220261129_0000%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261129_SommaroyBridge%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "挪威",
+   "norway",
+   "norsk",
+   "norwegian",
+   "ノルウェー"
+  ],
+  "content_tags": [
+   "跨海大桥",
+   "桥",
+   "公路",
+   "路灯",
+   "夜景",
+   "灯光",
+   "航拍",
+   "海面",
+   "岛屿",
+   "礁石",
+   "岩石海岸"
+  ]
  }
 ]

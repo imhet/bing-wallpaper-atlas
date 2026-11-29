@@ -13868,5 +13868,44 @@
    "树木",
    "历史建筑"
   ]
+ },
+ {
+  "id": "de-de-2026-11-28",
+  "market": "de-de",
+  "date": "2026-11-28",
+  "urlbase": "/th?id=OHR.SommaroyBridge_DE-DE0389158683",
+  "imageKey": "SommaroyBridge",
+  "title": "Brücken schlagen",
+  "desc": "Die Sommarøy-Brücke aus der Vogelperspektive, Tromsø, Norwegen (© Roberto Moiola/Sysaworld/Getty Images)",
+  "location": [
+   "Die Sommarøy-Brücke aus der Vogelperspektive",
+   "Tromsø",
+   "Norwegen"
+  ],
+  "region": null,
+  "photographer": "Roberto Moiola",
+  "gallery": "Sysaworld/Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Sommar%C3%B8y+Norwegen&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_SommaroyBridge%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "跨海大桥",
+   "桥",
+   "公路",
+   "路灯",
+   "夜景",
+   "灯光",
+   "航拍",
+   "海面",
+   "岛屿",
+   "礁石",
+   "岩石海岸"
+  ]
  }
 ]

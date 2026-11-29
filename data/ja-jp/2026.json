@@ -14065,5 +14065,48 @@
    "树木",
    "历史建筑"
   ]
+ },
+ {
+  "id": "ja-jp-2026-11-28",
+  "market": "ja-jp",
+  "date": "2026-11-28",
+  "urlbase": "/th?id=OHR.SommaroyBridge_JA-JP5698715932",
+  "imageKey": "SommaroyBridge",
+  "title": "海を渡る一本の橋",
+  "desc": "上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)",
+  "location": [
+   "上空から見たソマロイ橋、トロムソ、ノルウェー"
+  ],
+  "region": null,
+  "photographer": "Roberto Moiola",
+  "gallery": "Sysaworld/Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E3%82%BD%E3%83%9E%E3%83%AD%E3%82%A4+%E3%83%8E%E3%83%AB%E3%82%A6%E3%82%A7%E3%83%BC&form=hpcapt&filters=HpDate%3a%2220261128_1500%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_SommaroyBridge%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "挪威",
+   "norway",
+   "norsk",
+   "norwegian",
+   "ノルウェー"
+  ],
+  "content_tags": [
+   "跨海大桥",
+   "桥",
+   "公路",
+   "路灯",
+   "夜景",
+   "灯光",
+   "航拍",
+   "海面",
+   "岛屿",
+   "礁石",
+   "岩石海岸"
+  ]
  }
 ]
