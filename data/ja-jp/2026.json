@@ -14108,5 +14108,41 @@
    "礁石",
    "岩石海岸"
   ]
+ },
+ {
+  "id": "ja-jp-2026-11-29",
+  "market": "ja-jp",
+  "date": "2026-11-29",
+  "urlbase": "/th?id=OHR.QuiraingSkye_JA-JP6082295235",
+  "imageKey": "QuiraingSkye",
+  "title": "今も動き続ける大地",
+  "desc": "クイラング、トロッターニッシュ半島、スカイ島、スコットランド (© Matt Anderson Photography/Getty Images)",
+  "location": [
+   "クイラング、トロッターニッシュ半島、スカイ島、スコットランド"
+  ],
+  "region": null,
+  "photographer": "Matt Anderson Photography",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E3%82%AF%E3%82%A4%E3%83%A9%E3%83%B3%E3%82%B0+%E3%82%B9%E3%82%AB%E3%82%A4%E5%B3%B6&form=hpcapt&filters=HpDate%3a%2220261129_1500%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261129_QuiraingSkye%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "山谷",
+   "山地",
+   "草坡",
+   "岩石",
+   "晚霞",
+   "云层",
+   "阳光",
+   "湖泊",
+   "山脉",
+   "苏格兰高地"
+  ]
  }
 ]
