@@ -13620,5 +13620,43 @@
    "山脉",
    "苏格兰高地"
   ]
+ },
+ {
+  "id": "fr-fr-2026-11-30",
+  "market": "fr-fr",
+  "date": "2026-11-30",
+  "urlbase": "/th?id=OHR.EmperorAntarctica_FR-FR3759602204",
+  "imageKey": "EmperorAntarctica",
+  "title": "Le royaume des empereurs",
+  "desc": "Manchots empereurs, Terre de la Reine Maud, Antarctique (© Stefan Christmann/Nature Picture Library)",
+  "location": [
+   "Manchots empereurs",
+   "Terre de la Reine Maud",
+   "Antarctique"
+  ],
+  "region": null,
+  "photographer": "Stefan Christmann",
+  "gallery": "Nature Picture Library",
+  "copyrightlink": "https://www.bing.com/search?q=Jour+de+l%27Antarctique&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_EmperorAntarctica%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "帝企鹅",
+   "企鹅",
+   "冰山",
+   "冰原",
+   "雪地",
+   "南极",
+   "晨曦",
+   "野生动物",
+   "冰川",
+   "粉色天空"
+  ]
  }
 ]

@@ -14429,5 +14429,101 @@
    "礁石",
    "岩石海岸"
   ]
+ },
+ {
+  "id": "en-us-2026-11-30",
+  "market": "en-us",
+  "date": "2026-11-30",
+  "urlbase": "/th?id=OHR.QuiraingSkye_EN-US6751305839",
+  "imageKey": "QuiraingSkye",
+  "title": "Skye's sliding landscape",
+  "desc": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
+  "location": [
+   "The Quiraing",
+   "Trotternish",
+   "Isle of Skye",
+   "Scotland"
+  ],
+  "region": "英国",
+  "photographer": "Matt Anderson Photography",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0800%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_QuiraingSkye%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "苏格兰",
+   "scotland",
+   "scottish",
+   "蘇格蘭",
+   "英国",
+   "united kingdom",
+   "britain",
+   "england",
+   "english",
+   "英國",
+   "英格蘭",
+   "イギリス"
+  ],
+  "content_tags": [
+   "山谷",
+   "山地",
+   "草坡",
+   "岩石",
+   "晚霞",
+   "云层",
+   "阳光",
+   "湖泊",
+   "山脉",
+   "苏格兰高地"
+  ]
+ },
+ {
+  "id": "en-us-2026-12-01",
+  "market": "en-us",
+  "date": "2026-12-01",
+  "urlbase": "/th?id=OHR.EmperorAntarctica_EN-US6872270978",
+  "imageKey": "EmperorAntarctica",
+  "title": "Home of the emperors",
+  "desc": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+  "location": [
+   "Emperor penguins",
+   "Queen Maud Land",
+   "Antarctica"
+  ],
+  "region": "南极洲",
+  "photographer": "Stefan Christmann",
+  "gallery": "Nature Picture Library",
+  "copyrightlink": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0800%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_EmperorAntarctica%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "南极",
+   "antarctica",
+   "antarctic",
+   "南極",
+   "南极洲"
+  ],
+  "content_tags": [
+   "帝企鹅",
+   "企鹅",
+   "冰山",
+   "冰原",
+   "雪地",
+   "南极",
+   "晨曦",
+   "野生动物",
+   "冰川",
+   "粉色天空"
+  ]
  }
 ]
