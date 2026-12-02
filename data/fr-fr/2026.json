@@ -13658,5 +13658,30 @@
    "冰川",
    "粉色天空"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-01",
+  "market": "fr-fr",
+  "date": "2026-12-01",
+  "urlbase": "/th?id=OHR.ValettaSunrise_FR-FR3681826465",
+  "imageKey": "ValettaSunrise",
+  "title": "L'aube sur La Valette",
+  "desc": "Cité historique de la Valette, Malte (© RudyBalasko/Getty Images)",
+  "location": [
+   "Cité historique de la Valette",
+   "Malte"
+  ],
+  "region": null,
+  "photographer": "RudyBalasko",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=la+valette+malte&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_ValettaSunrise%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": []
  }
 ]

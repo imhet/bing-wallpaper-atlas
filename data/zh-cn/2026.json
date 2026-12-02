@@ -14906,5 +14906,60 @@
    "冰川",
    "粉色天空"
   ]
+ },
+ {
+  "id": "zh-cn-2026-12-01",
+  "market": "zh-cn",
+  "date": "2026-12-01",
+  "urlbase": "/th?id=OHR.ValettaSunrise_ZH-CN2806828520",
+  "imageKey": "ValettaSunrise",
+  "title": "瓦莱塔的黎明",
+  "desc": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
+  "location": [
+   "瓦莱塔历史名城",
+   "马耳他"
+  ],
+  "region": null,
+  "photographer": "RudyBalasko",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94+%E9%A9%AC%E8%80%B3%E4%BB%96&form=hpcapt&mkt=zh-cn",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_ValettaSunrise%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": []
+ },
+ {
+  "id": "zh-cn-2026-12-02",
+  "market": "zh-cn",
+  "date": "2026-12-02",
+  "urlbase": "/th?id=OHR.FicasBenghalensis_ZH-CN3012138144",
+  "imageKey": "FicasBenghalensis",
+  "title": "扎根历史",
+  "desc": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+  "location": [
+   "拱门遗迹上的孟加拉榕",
+   "伦滕波尔国家公园",
+   "印度"
+  ],
+  "region": "印度",
+  "photographer": "Vincent Grafhorst",
+  "gallery": "Minden Pictures",
+  "copyrightlink": "https://www.bing.com/search?q=%E4%BC%A6%E6%BB%95%E6%B3%A2%E5%B0%94%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_FicasBenghalensis%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "印度",
+   "india",
+   "インド"
+  ]
  }
 ]
