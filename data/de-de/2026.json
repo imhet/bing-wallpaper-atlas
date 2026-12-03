@@ -14008,6 +14008,62 @@
    "hd": true,
    "thumb": true
   },
-  "tags": []
+  "tags": [],
+  "content_tags": [
+   "瓦莱塔",
+   "圆顶教堂",
+   "教堂",
+   "尖塔",
+   "城市",
+   "晚霞",
+   "云",
+   "地中海",
+   "海",
+   "海岸",
+   "古城",
+   "建筑",
+   "屋顶",
+   "夜景灯光",
+   "马耳他"
+  ]
+ },
+ {
+  "id": "de-de-2026-12-02",
+  "market": "de-de",
+  "date": "2026-12-02",
+  "urlbase": "/th?id=OHR.FicasBenghalensis_DE-DE0055546952",
+  "imageKey": "FicasBenghalensis",
+  "title": "In der Geschichte verwurzelt",
+  "desc": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)",
+  "location": [
+   "Indischer Banyanbaum auf einer alten Ruine",
+   "Ranthambore-Nationalpark",
+   "Indien"
+  ],
+  "region": null,
+  "photographer": "Vincent Grafhorst",
+  "gallery": "Minden Pictures",
+  "copyrightlink": "https://www.bing.com/search?q=Ranthambore-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_FicasBenghalensis%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "榕树",
+   "树",
+   "气根",
+   "石拱门",
+   "遗迹",
+   "建筑",
+   "古树",
+   "土路",
+   "森林",
+   "树根",
+   "林间小道"
+  ]
  }
 ]

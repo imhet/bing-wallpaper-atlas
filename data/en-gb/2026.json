@@ -14612,6 +14612,66 @@
    "hd": true,
    "thumb": true
   },
-  "tags": []
+  "tags": [],
+  "content_tags": [
+   "瓦莱塔",
+   "圆顶教堂",
+   "教堂",
+   "尖塔",
+   "城市",
+   "晚霞",
+   "云",
+   "地中海",
+   "海",
+   "海岸",
+   "古城",
+   "建筑",
+   "屋顶",
+   "夜景灯光",
+   "马耳他"
+  ]
+ },
+ {
+  "id": "en-gb-2026-12-03",
+  "market": "en-gb",
+  "date": "2026-12-03",
+  "urlbase": "/th?id=OHR.FicasBenghalensis_EN-GB5925866069",
+  "imageKey": "FicasBenghalensis",
+  "title": "Rooted in history",
+  "desc": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
+  "location": [
+   "Indian banyan tree on arch ruin",
+   "Ranthambore National Park",
+   "India"
+  ],
+  "region": "印度",
+  "photographer": "Vincent Grafhorst",
+  "gallery": "Minden Pictures",
+  "copyrightlink": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate%3a%2220261203_0000%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261203_FicasBenghalensis%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "印度",
+   "india",
+   "インド"
+  ],
+  "content_tags": [
+   "榕树",
+   "树",
+   "气根",
+   "石拱门",
+   "遗迹",
+   "建筑",
+   "古树",
+   "土路",
+   "森林",
+   "树根",
+   "林间小道"
+  ]
  }
 ]

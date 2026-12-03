@@ -14208,7 +14208,24 @@
    "hd": true,
    "thumb": true
   },
-  "tags": []
+  "tags": [],
+  "content_tags": [
+   "瓦莱塔",
+   "圆顶教堂",
+   "教堂",
+   "尖塔",
+   "城市",
+   "晚霞",
+   "云",
+   "地中海",
+   "海",
+   "海岸",
+   "古城",
+   "建筑",
+   "屋顶",
+   "夜景灯光",
+   "马耳他"
+  ]
  },
  {
   "id": "ja-jp-2026-12-02",
@@ -14236,6 +14253,58 @@
    "印度",
    "india",
    "インド"
+  ],
+  "content_tags": [
+   "榕树",
+   "树",
+   "气根",
+   "石拱门",
+   "遗迹",
+   "建筑",
+   "古树",
+   "土路",
+   "森林",
+   "树根",
+   "林间小道"
+  ]
+ },
+ {
+  "id": "ja-jp-2026-12-03",
+  "market": "ja-jp",
+  "date": "2026-12-03",
+  "urlbase": "/th?id=OHR.CheetahLove_JA-JP7837288221",
+  "imageKey": "CheetahLove",
+  "title": "野生で生き続けるために",
+  "desc": "チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library)",
+  "location": [
+   "チーターの母子、サンブル、ケニア"
+  ],
+  "region": null,
+  "photographer": "Andy Rouse",
+  "gallery": "Nature Picture Library",
+  "copyrightlink": "https://www.bing.com/search?q=%E5%9B%BD%E9%9A%9B%E3%83%81%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AE%E6%97%A5&form=hpcapt&filters=HpDate%3a%2220261203_1500%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261203_CheetahLove%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "猎豹",
+   "猎豹幼崽",
+   "猫科动物",
+   "野生动物",
+   "草原",
+   "稀树草原",
+   "金色草丛",
+   "干草",
+   "夕阳",
+   "黄昏",
+   "旱季",
+   "母子互动",
+   "嬉戏"
   ]
  }
 ]
