@@ -14306,5 +14306,47 @@
    "母子互动",
    "嬉戏"
   ]
+ },
+ {
+  "id": "ja-jp-2026-12-04",
+  "market": "ja-jp",
+  "date": "2026-12-04",
+  "urlbase": "/th?id=OHR.SanibelMangroves_JA-JP9170961291",
+  "imageKey": "SanibelMangroves",
+  "title": "水辺に息づく命",
+  "desc": "ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ (© Diana Robinson Photography/Getty Images)",
+  "location": [
+   "ボウマンズ・ビーチのマングローブ水路、サニベル島、フロリダ州、アメリカ"
+  ],
+  "region": null,
+  "photographer": "Diana Robinson Photography",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E3%83%9C%E3%82%A6%E3%83%9E%E3%83%B3%E3%82%BA%E3%83%BB%E3%83%93%E3%83%BC%E3%83%81+%E3%83%9E%E3%83%B3%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%96+%E3%82%B5%E3%83%8B%E3%83%99%E3%83%AB%E5%B3%B6+%E3%83%95%E3%83%AD%E3%83%AA%E3%83%80&form=hpcapt&filters=HpDate%3a%2220261204_1500%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261204_SanibelMangroves%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "美国",
+   "usa",
+   "united states",
+   "america",
+   "美國",
+   "アメリカ"
+  ],
+  "content_tags": [
+   "河流",
+   "晚霞",
+   "树林",
+   "云",
+   "倒影",
+   "黄昏",
+   "天空",
+   "水面",
+   "湿地"
+  ]
  }
 ]

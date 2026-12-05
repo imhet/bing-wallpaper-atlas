@@ -13785,5 +13785,42 @@
    "母子互动",
    "嬉戏"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-04",
+  "market": "fr-fr",
+  "date": "2026-12-04",
+  "urlbase": "/th?id=OHR.SanibelMangroves_FR-FR5951256915",
+  "imageKey": "SanibelMangroves",
+  "title": "Entre plage et mangrove",
+  "desc": "Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)",
+  "location": [
+   "Mangroves sur l’île de Sanibel",
+   "Floride",
+   "États-Unis"
+  ],
+  "region": null,
+  "photographer": "Diana Robinson Photography",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=canal+dans+mangrove+bowman%27s+beach+sanibel&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261204_SanibelMangroves%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "河流",
+   "晚霞",
+   "树林",
+   "云",
+   "倒影",
+   "黄昏",
+   "天空",
+   "水面",
+   "湿地"
+  ]
  }
 ]
