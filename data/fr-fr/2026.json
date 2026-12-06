@@ -13822,5 +13822,54 @@
    "水面",
    "湿地"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-05",
+  "market": "fr-fr",
+  "date": "2026-12-05",
+  "urlbase": "/th?id=OHR.BlueDanube_FR-FR6093280311",
+  "imageKey": "BlueDanube",
+  "title": "Millénaire d’une nation",
+  "desc": "Le Bastion des pêcheurs surplombant le Danube, Budapest, Hongrie (© ZoltanGabor/Getty Images)",
+  "location": [
+   "Le Bastion des pêcheurs surplombant le Danube",
+   "Budapest",
+   "Hongrie"
+  ],
+  "region": null,
+  "photographer": "ZoltanGabor",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=bastion+des+p%C3%AAcheurs&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261205_BlueDanube%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "布达佩斯",
+   "budapest",
+   "ブダペシュト",
+   "布達佩斯"
+  ],
+  "content_tags": [
+   "渔人堡",
+   "城堡",
+   "布达佩斯",
+   "匈牙利国会大厦",
+   "建筑",
+   "多瑙河",
+   "河流",
+   "尖塔",
+   "城市",
+   "日落",
+   "晚霞",
+   "欧式建筑",
+   "屋顶",
+   "树木",
+   "黄昏",
+   "石阶"
+  ]
  }
 ]
