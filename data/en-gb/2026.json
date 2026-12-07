@@ -14819,5 +14819,54 @@
    "黄昏",
    "石阶"
   ]
+ },
+ {
+  "id": "en-gb-2026-12-07",
+  "market": "en-gb",
+  "date": "2026-12-07",
+  "urlbase": "/th?id=OHR.BNPsunrise_EN-GB4709270627",
+  "imageKey": "BNPsunrise",
+  "title": "Beauty in Banff",
+  "desc": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
+  "location": [
+   "Moraine Lake",
+   "Banff National Park",
+   "Canada"
+  ],
+  "region": "加拿大",
+  "photographer": "sara_winter",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate%3a%2220261207_0000%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_BNPsunrise%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "加拿大",
+   "canada",
+   "canadian",
+   "カナダ",
+   "班夫",
+   "banff"
+  ],
+  "content_tags": [
+   "梦莲湖",
+   "湖泊",
+   "雪山",
+   "落基山脉",
+   "山峰",
+   "日照金山",
+   "晚霞",
+   "针叶林",
+   "森林",
+   "倒影",
+   "云彩",
+   "岩石山体",
+   "班夫国家公园",
+   "加拿大"
+  ]
  }
 ]
