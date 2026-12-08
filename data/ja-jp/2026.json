@@ -14435,5 +14435,44 @@
    "班夫国家公园",
    "加拿大"
   ]
+ },
+ {
+  "id": "ja-jp-2026-12-07",
+  "market": "ja-jp",
+  "date": "2026-12-07",
+  "urlbase": "/th?id=OHR.LaplandTree_JA-JP1536765917",
+  "imageKey": "LaplandTree",
+  "title": "夜空に舞うオーロラ",
+  "desc": "オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images)",
+  "location": [
+   "オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド"
+  ],
+  "region": null,
+  "photographer": "Roberto Moiola",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E3%83%AC%E3%83%B4%E3%82%A3+%E3%83%A9%E3%83%83%E3%83%97%E3%83%A9%E3%83%B3%E3%83%89+%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9&form=hpcapt&filters=HpDate%3a%2220261207_1500%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "极光",
+   "云杉",
+   "树",
+   "针叶林",
+   "森林",
+   "积雪",
+   "雪地",
+   "雪丘",
+   "雪原",
+   "山丘",
+   "夜空",
+   "星空",
+   "冬季"
+  ]
  }
 ]

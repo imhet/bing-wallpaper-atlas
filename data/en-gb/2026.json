@@ -14868,5 +14868,52 @@
    "班夫国家公园",
    "加拿大"
   ]
+ },
+ {
+  "id": "en-gb-2026-12-08",
+  "market": "en-gb",
+  "date": "2026-12-08",
+  "urlbase": "/th?id=OHR.LaplandTree_EN-GB5104604888",
+  "imageKey": "LaplandTree",
+  "title": "Dance of the Northern Lights",
+  "desc": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+  "location": [
+   "Snow-covered forest under the Northern Lights",
+   "Levi",
+   "Lapland",
+   "Finland"
+  ],
+  "region": "芬兰",
+  "photographer": "Roberto Moiola",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Finnish+Lapland&form=hpcapt&filters=HpDate%3a%2220261208_0000%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261208_LaplandTree%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "芬兰",
+   "finland",
+   "finnish",
+   "芬蘭"
+  ],
+  "content_tags": [
+   "极光",
+   "云杉",
+   "树",
+   "针叶林",
+   "森林",
+   "积雪",
+   "雪地",
+   "雪丘",
+   "雪原",
+   "山丘",
+   "夜空",
+   "星空",
+   "冬季"
+  ]
  }
 ]

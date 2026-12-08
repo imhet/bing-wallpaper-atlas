@@ -14248,5 +14248,47 @@
    "班夫国家公园",
    "加拿大"
   ]
+ },
+ {
+  "id": "de-de-2026-12-07",
+  "market": "de-de",
+  "date": "2026-12-07",
+  "urlbase": "/th?id=OHR.LaplandTree_DE-DE5492760380",
+  "imageKey": "LaplandTree",
+  "title": "Tanz der Nordlichter",
+  "desc": "Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)",
+  "location": [
+   "Schneebedeckter Wald unter den Nordlichtern",
+   "Levi",
+   "Lappland",
+   "Finnland"
+  ],
+  "region": null,
+  "photographer": "Roberto Moiola",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Nordlichter&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "极光",
+   "云杉",
+   "树",
+   "针叶林",
+   "森林",
+   "积雪",
+   "雪地",
+   "雪丘",
+   "雪原",
+   "山丘",
+   "夜空",
+   "星空",
+   "冬季"
+  ]
  }
 ]

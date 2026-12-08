@@ -13920,5 +13920,47 @@
    "班夫国家公园",
    "加拿大"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-07",
+  "market": "fr-fr",
+  "date": "2026-12-07",
+  "urlbase": "/th?id=OHR.LaplandTree_FR-FR7446657806",
+  "imageKey": "LaplandTree",
+  "title": "Danse des aurores boréales",
+  "desc": "Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images)",
+  "location": [
+   "Forêt sous les aurores boréales",
+   "Levi",
+   "Laponie",
+   "Finlande"
+  ],
+  "region": null,
+  "photographer": "Roberto Moiola",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=aurore+polaire&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "极光",
+   "云杉",
+   "树",
+   "针叶林",
+   "森林",
+   "积雪",
+   "雪地",
+   "雪丘",
+   "雪原",
+   "山丘",
+   "夜空",
+   "星空",
+   "冬季"
+  ]
  }
 ]
