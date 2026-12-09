@@ -15236,5 +15236,52 @@
    "星空",
    "冬季"
   ]
+ },
+ {
+  "id": "zh-cn-2026-12-08",
+  "market": "zh-cn",
+  "date": "2026-12-08",
+  "urlbase": "/th?id=OHR.TempleApollo_ZH-CN4760088491",
+  "imageKey": "TempleApollo",
+  "title": "历史的金色光芒",
+  "desc": "阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)",
+  "location": [
+   "阿波罗神庙",
+   "锡德古城",
+   "安塔利亚",
+   "土耳其"
+  ],
+  "region": "土耳其",
+  "photographer": "ozgurdonmaz",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E9%98%BF%E6%B3%A2%E7%BD%97%E7%A5%9E%E5%BA%99+%E5%AE%89%E5%A1%94%E5%88%A9%E4%BA%9A&form=hpcapt&mkt=zh-cn",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261208_TempleApollo%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "土耳其",
+   "turkey",
+   "türkiye",
+   "turkish",
+   "トルコ"
+  ],
+  "content_tags": [
+   "神庙遗址",
+   "罗马柱",
+   "石柱",
+   "拱门",
+   "古城废墟",
+   "石墙",
+   "石板路",
+   "夜空",
+   "暮色",
+   "云",
+   "暖黄灯光",
+   "历史建筑"
+  ]
  }
 ]

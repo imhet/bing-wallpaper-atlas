@@ -13962,5 +13962,45 @@
    "星空",
    "冬季"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-08",
+  "market": "fr-fr",
+  "date": "2026-12-08",
+  "urlbase": "/th?id=OHR.TempleApollo_FR-FR8010902694",
+  "imageKey": "TempleApollo",
+  "title": "Éclat doré de l’Histoire",
+  "desc": "Temple d'Apollon à Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
+  "location": [
+   "Temple d'Apollon à Side",
+   "Antalya",
+   "Türkiye"
+  ],
+  "region": null,
+  "photographer": "ozgurdonmaz",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Temple+d%27Apollon+Antalya&form=hpcapt&filters=HpDate%3a%2220261208_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261208_TempleApollo%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "神庙遗址",
+   "罗马柱",
+   "石柱",
+   "拱门",
+   "古城废墟",
+   "石墙",
+   "石板路",
+   "夜空",
+   "暮色",
+   "云",
+   "暖黄灯光",
+   "历史建筑"
+  ]
  }
 ]

@@ -14474,5 +14474,49 @@
    "星空",
    "冬季"
   ]
+ },
+ {
+  "id": "ja-jp-2026-12-08",
+  "market": "ja-jp",
+  "date": "2026-12-08",
+  "urlbase": "/th?id=OHR.TempleApollo_JA-JP1825412571",
+  "imageKey": "TempleApollo",
+  "title": "黄金色に輝く古代遺跡",
+  "desc": "アポロン神殿、シデ、アンタルヤ、トルコ (© ozgurdonmaz/Getty Images)",
+  "location": [
+   "アポロン神殿、シデ、アンタルヤ、トルコ"
+  ],
+  "region": null,
+  "photographer": "ozgurdonmaz",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E3%82%B7%E3%83%87+%E3%82%A2%E3%83%9D%E3%83%AD%E3%83%B3%E7%A5%9E%E6%AE%BF&form=hpcapt&filters=HpDate%3a%2220261208_1500%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261208_TempleApollo%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "土耳其",
+   "turkey",
+   "türkiye",
+   "turkish",
+   "トルコ"
+  ],
+  "content_tags": [
+   "神庙遗址",
+   "罗马柱",
+   "石柱",
+   "拱门",
+   "古城废墟",
+   "石墙",
+   "石板路",
+   "夜空",
+   "暮色",
+   "云",
+   "暖黄灯光",
+   "历史建筑"
+  ]
  }
 ]
