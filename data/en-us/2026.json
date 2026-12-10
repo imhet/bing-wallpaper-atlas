@@ -14839,5 +14839,82 @@
    "星空",
    "冬季"
   ]
+ },
+ {
+  "id": "en-us-2026-12-09",
+  "market": "en-us",
+  "date": "2026-12-09",
+  "urlbase": "/th?id=OHR.TempleApollo_EN-US8056177686",
+  "imageKey": "TempleApollo",
+  "title": "The golden glow of history",
+  "desc": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
+  "location": [
+   "Temple of Apollo in Side",
+   "Antalya",
+   "Türkiye"
+  ],
+  "region": null,
+  "photographer": "ozgurdonmaz",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Temple+of+Apollo+Antalya&form=hpcapt&filters=HpDate%3a%2220261209_0800%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261209_TempleApollo%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "神庙遗址",
+   "罗马柱",
+   "石柱",
+   "拱门",
+   "古城废墟",
+   "石墙",
+   "石板路",
+   "夜空",
+   "暮色",
+   "云",
+   "暖黄灯光",
+   "历史建筑"
+  ]
+ },
+ {
+  "id": "en-us-2026-12-10",
+  "market": "en-us",
+  "date": "2026-12-10",
+  "urlbase": "/th?id=OHR.CheshireDeer_EN-US3821670690",
+  "imageKey": "CheshireDeer",
+  "title": "Breath of the wild",
+  "desc": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
+  "location": [
+   "Fallow deer at dawn",
+   "Cheshire",
+   "England"
+  ],
+  "region": "英国",
+  "photographer": "Ben Hall",
+  "gallery": "Nature Picture Library",
+  "copyrightlink": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261210_0800%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261210_CheshireDeer%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "英国",
+   "united kingdom",
+   "britain",
+   "england",
+   "english",
+   "英國",
+   "英格蘭",
+   "イギリス",
+   "scotland",
+   "wales"
+  ]
  }
 ]

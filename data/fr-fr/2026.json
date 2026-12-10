@@ -14002,5 +14002,31 @@
    "暖黄灯光",
    "历史建筑"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-09",
+  "market": "fr-fr",
+  "date": "2026-12-09",
+  "urlbase": "/th?id=OHR.CheshireDeer_FR-FR4942487795",
+  "imageKey": "CheshireDeer",
+  "title": "Instant pour souffler",
+  "desc": "Daim à l’aube, Cheshire, Angleterre (© Ben Hall/Nature Picture Library)",
+  "location": [
+   "Daim à l’aube",
+   "Cheshire",
+   "Angleterre"
+  ],
+  "region": null,
+  "photographer": "Ben Hall",
+  "gallery": "Nature Picture Library",
+  "copyrightlink": "https://www.bing.com/search?q=daim&form=hpcapt&filters=HpDate%3a%2220261209_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261209_CheshireDeer%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": []
  }
 ]
