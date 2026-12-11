@@ -14915,6 +14915,72 @@
    "イギリス",
    "scotland",
    "wales"
+  ],
+  "content_tags": [
+   "雄鹿",
+   "鹿",
+   "鹿角",
+   "森林",
+   "树林",
+   "晨雾",
+   "雾",
+   "逆光",
+   "晨光",
+   "日出",
+   "秋色",
+   "秋天",
+   "蕨类植物",
+   "植物",
+   "大树",
+   "树干",
+   "草地",
+   "野生动物",
+   "剪影",
+   "光束"
+  ]
+ },
+ {
+  "id": "en-us-2026-12-11",
+  "market": "en-us",
+  "date": "2026-12-11",
+  "urlbase": "/th?id=OHR.ChoptaTrek_EN-US2628208207",
+  "imageKey": "ChoptaTrek",
+  "title": "Celebrating nature's giants",
+  "desc": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
+  "location": [
+   "Panoramic view of Himalayan peaks from Chopta",
+   "Uttarakhand",
+   "India"
+  ],
+  "region": "印度",
+  "photographer": "anand purohit",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0800%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_ChoptaTrek%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "印度",
+   "india",
+   "インド"
+  ],
+  "content_tags": [
+   "雪山",
+   "干城章嘉峰",
+   "山峰",
+   "山脉",
+   "喜马拉雅山脉",
+   "日照金山",
+   "晚霞",
+   "云层",
+   "黄昏",
+   "天空",
+   "山脊",
+   "岩石"
   ]
  }
 ]
