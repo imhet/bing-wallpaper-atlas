@@ -14429,5 +14429,38 @@
    "山脊",
    "岩石"
   ]
+ },
+ {
+  "id": "de-de-2026-12-11",
+  "market": "de-de",
+  "date": "2026-12-11",
+  "urlbase": "/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314",
+  "imageKey": "PoinsettiaSparkle",
+  "title": "Klassiker der Weihnachtszeit",
+  "desc": "Weihnachtsstern (© egiadone/Getty Images)",
+  "location": [
+   "Weihnachtsstern"
+  ],
+  "region": null,
+  "photographer": "egiadone",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Weihnachtsstern+Pflanze&form=hpcapt&filters=HpDate%3a%2220261211_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_PoinsettiaSparkle%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "一品红",
+   "花",
+   "霜",
+   "花蕊",
+   "冰晶",
+   "冬季",
+   "特写"
+  ]
  }
 ]

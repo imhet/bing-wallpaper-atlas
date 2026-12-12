@@ -14606,5 +14606,38 @@
    "山脊",
    "岩石"
   ]
+ },
+ {
+  "id": "ja-jp-2026-12-11",
+  "market": "ja-jp",
+  "date": "2026-12-11",
+  "urlbase": "/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257",
+  "imageKey": "PoinsettiaSparkle",
+  "title": "クリスマスの人気者",
+  "desc": "ポインセチア (© egiadone/Getty Images)",
+  "location": [
+   "ポインセチア"
+  ],
+  "region": null,
+  "photographer": "egiadone",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BB%E3%83%81%E3%82%A2&form=hpcapt&filters=HpDate%3a%2220261211_1500%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_PoinsettiaSparkle%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "一品红",
+   "花",
+   "霜",
+   "花蕊",
+   "冰晶",
+   "冬季",
+   "特写"
+  ]
  }
 ]

@@ -14090,5 +14090,39 @@
    "山脊",
    "岩石"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-11",
+  "market": "fr-fr",
+  "date": "2026-12-11",
+  "urlbase": "/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591",
+  "imageKey": "PoinsettiaSparkle",
+  "title": "L’incontournable des fêtes de fin d'année",
+  "desc": "Poinsettia, l’étoile de Noël (© egiadone/Getty Images)",
+  "location": [
+   "Poinsettia",
+   "l’étoile de Noël"
+  ],
+  "region": null,
+  "photographer": "egiadone",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Poinsettia&form=hpcapt&filters=HpDate%3a%2220261211_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_PoinsettiaSparkle%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "一品红",
+   "花",
+   "霜",
+   "花蕊",
+   "冰晶",
+   "冬季",
+   "特写"
+  ]
  }
 ]
