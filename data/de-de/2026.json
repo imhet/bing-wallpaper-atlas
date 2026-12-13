@@ -14462,5 +14462,42 @@
    "冬季",
    "特写"
   ]
+ },
+ {
+  "id": "de-de-2026-12-12",
+  "market": "de-de",
+  "date": "2026-12-12",
+  "urlbase": "/th?id=OHR.FourGait_DE-DE2565840557",
+  "imageKey": "FourGait",
+  "title": "Klein, aber oho!",
+  "desc": "Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)",
+  "location": [
+   "Islandpferde bei Sonnenuntergang"
+  ],
+  "region": null,
+  "photographer": "Jude Limage",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Islandpferde&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_FourGait%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "冰岛马",
+   "马",
+   "马群",
+   "雪",
+   "雪原",
+   "晚霞",
+   "冬季",
+   "云",
+   "天空",
+   "鬃毛",
+   "牧场"
+  ]
  }
 ]
