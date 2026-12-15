@@ -15499,5 +15499,98 @@
    "冬季",
    "枯枝"
   ]
+ },
+ {
+  "id": "zh-cn-2026-12-14",
+  "market": "zh-cn",
+  "date": "2026-12-14",
+  "urlbase": "/th?id=OHR.BlackForest_ZH-CN0985743298",
+  "imageKey": "BlackForest",
+  "title": "黑森林中的璀璨灯火",
+  "desc": "圣诞集市，拉芬纳峡谷，黑森林，德国 (© Arnulf Hettrich/Getty Images)",
+  "location": [
+   "圣诞集市",
+   "拉芬纳峡谷",
+   "黑森林",
+   "德国"
+  ],
+  "region": "德国",
+  "photographer": "Arnulf Hettrich",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E6%8B%89%E8%8A%AC%E7%BA%B3%E5%B3%A1%E8%B0%B7%E5%9C%A3%E8%AF%9E%E9%9B%86%E5%B8%82&form=hpcapt&mkt=zh-cn",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_BlackForest%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "德国",
+   "germany",
+   "deutschland",
+   "german",
+   "ドイツ",
+   "德國"
+  ],
+  "content_tags": [
+   "石拱桥",
+   "高架桥",
+   "桥梁",
+   "圣诞市集",
+   "圣诞树",
+   "市集木屋",
+   "人群",
+   "积雪",
+   "雪景",
+   "针叶林",
+   "森林",
+   "山谷",
+   "峡谷",
+   "冬季",
+   "夜景",
+   "彩灯"
+  ]
+ },
+ {
+  "id": "zh-cn-2026-12-15",
+  "market": "zh-cn",
+  "date": "2026-12-15",
+  "urlbase": "/th?id=OHR.Pokljuka_ZH-CN4637610167",
+  "imageKey": "Pokljuka",
+  "title": "白雪与山辉",
+  "desc": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
+  "location": [
+   "日出时的云杉林与群山",
+   "波克卢卡",
+   "斯洛文尼亚"
+  ],
+  "region": "斯洛文尼亚",
+  "photographer": "24K-Production",
+  "gallery": "Alamy",
+  "copyrightlink": "https://www.bing.com/search?q=%E6%B3%A2%E5%85%8B%E5%8D%A2%E5%8D%A1&form=hpcapt&mkt=zh-cn",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261215_Pokljuka%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "斯洛文尼亚",
+   "slovenia"
+  ],
+  "content_tags": [
+   "雪杉林",
+   "森林",
+   "雪山",
+   "山脉",
+   "雪",
+   "冬季",
+   "晚霞",
+   "天空",
+   "针叶树",
+   "云层"
+  ]
  }
 ]

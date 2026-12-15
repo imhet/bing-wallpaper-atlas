@@ -14202,5 +14202,49 @@
    "冬季",
    "枯枝"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-14",
+  "market": "fr-fr",
+  "date": "2026-12-14",
+  "urlbase": "/th?id=OHR.BlackForest_FR-FR3926410664",
+  "imageKey": "BlackForest",
+  "title": "La Forêt-Noire s'illumine",
+  "desc": "Marché de Noël dans les gorges de Ravenna, Forêt-Noire, Allemagne (© Arnulf Hettrich/Getty Images)",
+  "location": [
+   "Marché de Noël dans les gorges de Ravenna",
+   "Forêt-Noire",
+   "Allemagne"
+  ],
+  "region": null,
+  "photographer": "Arnulf Hettrich",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Gorges+de+Ravenna+March%C3%A9+de+No%C3%ABl&form=hpcapt&filters=HpDate%3a%2220261214_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_BlackForest%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "石拱桥",
+   "高架桥",
+   "桥梁",
+   "圣诞市集",
+   "圣诞树",
+   "市集木屋",
+   "人群",
+   "积雪",
+   "雪景",
+   "针叶林",
+   "森林",
+   "山谷",
+   "峡谷",
+   "冬季",
+   "夜景",
+   "彩灯"
+  ]
  }
 ]

@@ -14546,5 +14546,56 @@
    "冬季",
    "枯枝"
   ]
+ },
+ {
+  "id": "de-de-2026-12-14",
+  "market": "de-de",
+  "date": "2026-12-14",
+  "urlbase": "/th?id=OHR.BlackForest_DE-DE5127964828",
+  "imageKey": "BlackForest",
+  "title": "Leuchten im Schwarzwald",
+  "desc": "Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images)",
+  "location": [
+   "Weihnachtsmarkt in der Ravennaschlucht",
+   "Schwarzwald",
+   "Deutschland"
+  ],
+  "region": null,
+  "photographer": "Arnulf Hettrich",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Weihnachtsmarkt+Ravennaschlucht&form=hpcapt&filters=HpDate%3a%2220261214_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_BlackForest%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "德国",
+   "germany",
+   "deutschland",
+   "german",
+   "ドイツ",
+   "德國"
+  ],
+  "content_tags": [
+   "石拱桥",
+   "高架桥",
+   "桥梁",
+   "圣诞市集",
+   "圣诞树",
+   "市集木屋",
+   "人群",
+   "积雪",
+   "雪景",
+   "针叶林",
+   "森林",
+   "山谷",
+   "峡谷",
+   "冬季",
+   "夜景",
+   "彩灯"
+  ]
  }
 ]

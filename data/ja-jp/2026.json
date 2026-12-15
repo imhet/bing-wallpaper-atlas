@@ -14721,5 +14721,90 @@
    "冬季",
    "枯枝"
   ]
+ },
+ {
+  "id": "ja-jp-2026-12-14",
+  "market": "ja-jp",
+  "date": "2026-12-14",
+  "urlbase": "/th?id=OHR.BlackForest_JA-JP5336373925",
+  "imageKey": "BlackForest",
+  "title": "光に包まれる黒い森",
+  "desc": "ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ (© Arnulf Hettrich/Getty Images)",
+  "location": [
+   "ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ"
+  ],
+  "region": null,
+  "photographer": "Arnulf Hettrich",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E3%83%A9%E3%83%B4%E3%82%A7%E3%83%B3%E3%83%8A%E6%B8%93%E8%B0%B7+%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88&form=hpcapt&filters=HpDate%3a%2220261214_1500%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_BlackForest%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "德国",
+   "germany",
+   "deutschland",
+   "german",
+   "ドイツ",
+   "德國"
+  ],
+  "content_tags": [
+   "石拱桥",
+   "高架桥",
+   "桥梁",
+   "圣诞市集",
+   "圣诞树",
+   "市集木屋",
+   "人群",
+   "积雪",
+   "雪景",
+   "针叶林",
+   "森林",
+   "山谷",
+   "峡谷",
+   "冬季",
+   "夜景",
+   "彩灯"
+  ]
+ },
+ {
+  "id": "ja-jp-2026-12-15",
+  "market": "ja-jp",
+  "date": "2026-12-15",
+  "urlbase": "/th?id=OHR.Pokljuka_JA-JP0642522909",
+  "imageKey": "Pokljuka",
+  "title": "雪山を染める朝の光",
+  "desc": "朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)",
+  "location": [
+   "朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア"
+  ],
+  "region": null,
+  "photographer": "24K-Production",
+  "gallery": "Alamy",
+  "copyrightlink": "https://www.bing.com/search?q=%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%A5%E3%82%AB&form=hpcapt&filters=HpDate%3a%2220261215_1500%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261215_Pokljuka%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "雪杉林",
+   "森林",
+   "雪山",
+   "山脉",
+   "雪",
+   "冬季",
+   "晚霞",
+   "天空",
+   "针叶树",
+   "云层"
+  ]
  }
 ]

@@ -15092,5 +15092,56 @@
    "冬季",
    "枯枝"
   ]
+ },
+ {
+  "id": "en-us-2026-12-15",
+  "market": "en-us",
+  "date": "2026-12-15",
+  "urlbase": "/th?id=OHR.BlackForest_EN-US3776423690",
+  "imageKey": "BlackForest",
+  "title": "Aglow in the Black Forest",
+  "desc": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
+  "location": [
+   "Christmas market in the Ravenna Gorge",
+   "Black Forest",
+   "Germany"
+  ],
+  "region": "德国",
+  "photographer": "Arnulf Hettrich",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0800%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261215_BlackForest%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "德国",
+   "germany",
+   "deutschland",
+   "german",
+   "ドイツ",
+   "德國"
+  ],
+  "content_tags": [
+   "石拱桥",
+   "高架桥",
+   "桥梁",
+   "圣诞市集",
+   "圣诞树",
+   "市集木屋",
+   "人群",
+   "积雪",
+   "雪景",
+   "针叶林",
+   "森林",
+   "山谷",
+   "峡谷",
+   "冬季",
+   "夜景",
+   "彩灯"
+  ]
  }
 ]
