@@ -14597,5 +14597,43 @@
    "夜景",
    "彩灯"
   ]
+ },
+ {
+  "id": "de-de-2026-12-15",
+  "market": "de-de",
+  "date": "2026-12-15",
+  "urlbase": "/th?id=OHR.Pokljuka_DE-DE2443966192",
+  "imageKey": "Pokljuka",
+  "title": "Schnee und Alpenglühen",
+  "desc": "Fichtenwald und Berge bei Sonnenaufgang, Pokljuka, Slowenien (© 24K-Production/Alamy)",
+  "location": [
+   "Fichtenwald und Berge bei Sonnenaufgang",
+   "Pokljuka",
+   "Slowenien"
+  ],
+  "region": null,
+  "photographer": "24K-Production",
+  "gallery": "Alamy",
+  "copyrightlink": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261215_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261215_Pokljuka%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "雪杉林",
+   "森林",
+   "雪山",
+   "山脉",
+   "雪",
+   "冬季",
+   "晚霞",
+   "天空",
+   "针叶树",
+   "云层"
+  ]
  }
 ]

@@ -15143,5 +15143,46 @@
    "夜景",
    "彩灯"
   ]
+ },
+ {
+  "id": "en-us-2026-12-16",
+  "market": "en-us",
+  "date": "2026-12-16",
+  "urlbase": "/th?id=OHR.Pokljuka_EN-US7749486814",
+  "imageKey": "Pokljuka",
+  "title": "Snow and alpenglow",
+  "desc": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
+  "location": [
+   "Spruce forest and mountains at sunrise",
+   "Pokljuka",
+   "Slovenia"
+  ],
+  "region": "斯洛文尼亚",
+  "photographer": "24K-Production",
+  "gallery": "Alamy",
+  "copyrightlink": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0800%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_Pokljuka%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "斯洛文尼亚",
+   "slovenia"
+  ],
+  "content_tags": [
+   "雪杉林",
+   "森林",
+   "雪山",
+   "山脉",
+   "雪",
+   "冬季",
+   "晚霞",
+   "天空",
+   "针叶树",
+   "云层"
+  ]
  }
 ]
