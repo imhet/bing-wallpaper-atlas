@@ -15231,5 +15231,60 @@
    "森林",
    "碧绿河水"
   ]
+ },
+ {
+  "id": "en-us-2026-12-18",
+  "market": "en-us",
+  "date": "2026-12-18",
+  "urlbase": "/th?id=OHR.PortoVenere_EN-US4168711770",
+  "imageKey": "PortoVenere",
+  "title": "The glow of inspiration",
+  "desc": "Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)",
+  "location": [
+   "Porto Venere",
+   "La Spezia",
+   "Italy"
+  ],
+  "region": "意大利",
+  "photographer": "Sean Pavone",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italy&form=hpcapt&filters=HpDate%3a%2220261218_0800%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261218_PortoVenere%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "意大利",
+   "italy",
+   "italia",
+   "義大利",
+   "italian",
+   "イタリア",
+   "波尔图",
+   "porto",
+   "oporto",
+   "波爾圖"
+  ],
+  "content_tags": [
+   "韦内雷港",
+   "港口",
+   "木船",
+   "船",
+   "彩色房屋",
+   "海滨小镇",
+   "建筑",
+   "晚霞",
+   "黄昏",
+   "城堡",
+   "教堂",
+   "山丘",
+   "海面倒影",
+   "渔村",
+   "灯火",
+   "海岸线"
+  ]
  }
 ]
