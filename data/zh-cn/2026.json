@@ -15737,5 +15737,54 @@
    "野生动物",
    "森林"
   ]
+ },
+ {
+  "id": "zh-cn-2026-12-19",
+  "market": "zh-cn",
+  "date": "2026-12-19",
+  "urlbase": "/th?id=OHR.Hamnoy_ZH-CN5658619076",
+  "imageKey": "Hamnoy",
+  "title": "温暖极夜",
+  "desc": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
+  "location": [
+   "哈姆诺伊上空的北极光",
+   "挪威"
+  ],
+  "region": "挪威",
+  "photographer": "Piotr Krzeslak",
+  "gallery": "Shutterstock",
+  "copyrightlink": "https://www.bing.com/search?q=%E6%8C%AA%E5%A8%81%E5%93%88%E5%A7%86%E8%AF%BA%E4%BC%8A&form=hpcapt&mkt=zh-cn",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Hamnoy%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "北极",
+   "arctic",
+   "北極",
+   "挪威",
+   "norway",
+   "norsk",
+   "norwegian",
+   "ノルウェー"
+  ],
+  "content_tags": [
+   "极光",
+   "雪山",
+   "红色小屋",
+   "渔村",
+   "罗弗敦群岛",
+   "房屋",
+   "峡湾",
+   "海湾",
+   "雪",
+   "夜空",
+   "岩石海岸",
+   "冬季",
+   "倒影"
+  ]
  }
 ]

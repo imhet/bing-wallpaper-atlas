@@ -15286,5 +15286,52 @@
    "灯火",
    "海岸线"
   ]
+ },
+ {
+  "id": "en-us-2026-12-19",
+  "market": "en-us",
+  "date": "2026-12-19",
+  "urlbase": "/th?id=OHR.Ailuropoda_EN-US5507875214",
+  "imageKey": "Ailuropoda",
+  "title": "A black and white winter",
+  "desc": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
+  "location": [
+   "Two giant pandas climbing a tree",
+   "Sichuan",
+   "China"
+  ],
+  "region": "中国",
+  "photographer": "Juan Carlos Munoz",
+  "gallery": "Minden",
+  "copyrightlink": "https://www.bing.com/search?q=giant+pandas&form=hpcapt&filters=HpDate%3a%2220261219_0800%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Ailuropoda%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "中国",
+   "china",
+   "chinese",
+   "中國",
+   "四川",
+   "sichuan"
+  ],
+  "content_tags": [
+   "大熊猫",
+   "熊猫",
+   "动物",
+   "爬树",
+   "树干",
+   "树木",
+   "雪",
+   "下雪",
+   "雪天",
+   "冬季",
+   "野生动物",
+   "森林"
+  ]
  }
 ]

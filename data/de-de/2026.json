@@ -14778,5 +14778,44 @@
    "野生动物",
    "森林"
   ]
+ },
+ {
+  "id": "de-de-2026-12-19",
+  "market": "de-de",
+  "date": "2026-12-19",
+  "urlbase": "/th?id=OHR.Hamnoy_DE-DE8041102588",
+  "imageKey": "Hamnoy",
+  "title": "Leuchtende Polarnacht",
+  "desc": "Nordlichter über Hamnøy in Norwegen (© Piotr Krzeslak/Shutterstock)",
+  "location": [
+   "Nordlichter über Hamnøy in Norwegen"
+  ],
+  "region": null,
+  "photographer": "Piotr Krzeslak",
+  "gallery": "Shutterstock",
+  "copyrightlink": "https://www.bing.com/search?q=Hamnoy%2c+Norwegen&form=hpcapt&filters=HpDate%3a%2220261219_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Hamnoy%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "极光",
+   "雪山",
+   "红色小屋",
+   "渔村",
+   "罗弗敦群岛",
+   "房屋",
+   "峡湾",
+   "海湾",
+   "雪",
+   "夜空",
+   "岩石海岸",
+   "冬季",
+   "倒影"
+  ]
  }
 ]
