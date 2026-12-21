@@ -14454,5 +14454,52 @@
    "冬季",
    "倒影"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-20",
+  "market": "fr-fr",
+  "date": "2026-12-20",
+  "urlbase": "/th?id=OHR.KunmingSolstice_FR-FR8827147750",
+  "imageKey": "KunmingSolstice",
+  "title": "Lumière dorée sous les arches",
+  "desc": "Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine  (© bingdian/Getty Images)",
+  "location": [
+   "Le pont aux Dix-sept arches",
+   "Palais d’été de Beijing",
+   "Chine"
+  ],
+  "region": null,
+  "photographer": "bingdian",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=solstice+d%27hiver&form=hpcapt&filters=HpDate%3a%2220261220_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_KunmingSolstice%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "北京",
+   "beijing",
+   "peking"
+  ],
+  "content_tags": [
+   "十七孔桥",
+   "拱桥",
+   "颐和园",
+   "昆明湖",
+   "金光穿洞",
+   "湖泊",
+   "晚霞",
+   "亭子",
+   "古建筑",
+   "树林",
+   "冰面",
+   "城市天际线",
+   "高楼大厦",
+   "夕阳",
+   "冬季"
+  ]
  }
 ]
