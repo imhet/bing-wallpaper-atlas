@@ -15516,5 +15516,50 @@
    "夕阳",
    "冬季"
   ]
+ },
+ {
+  "id": "en-gb-2026-12-22",
+  "market": "en-gb",
+  "date": "2026-12-22",
+  "urlbase": "/th?id=OHR.HolidayNeddick_EN-GB3925885170",
+  "imageKey": "HolidayNeddick",
+  "title": "A nub of festive magic",
+  "desc": "Festive lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+  "location": [
+   "Festive lights on Cape Neddick Light in York",
+   "Maine",
+   "USA"
+  ],
+  "region": "美国",
+  "photographer": "DenisTangneyJr",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261222_0000%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_HolidayNeddick%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "美国",
+   "usa",
+   "united states",
+   "america",
+   "美國",
+   "アメリカ"
+  ],
+  "content_tags": [
+   "灯塔",
+   "雪",
+   "夜景",
+   "礁石",
+   "海岸",
+   "小屋",
+   "圣诞彩灯",
+   "冬季",
+   "大海",
+   "岛屿"
+  ]
  }
 ]

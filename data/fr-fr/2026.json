@@ -14501,5 +14501,44 @@
    "夕阳",
    "冬季"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-21",
+  "market": "fr-fr",
+  "date": "2026-12-21",
+  "urlbase": "/th?id=OHR.HolidayNeddick_FR-FR2982974277",
+  "imageKey": "HolidayNeddick",
+  "title": "Cap sur la lumière",
+  "desc": "Phare de Cape Neddick illuminé, York, Maine, États-Unis (© DenisTangneyJr/Getty Images)",
+  "location": [
+   "Phare de Cape Neddick illuminé",
+   "York",
+   "Maine",
+   "États-Unis"
+  ],
+  "region": null,
+  "photographer": "DenisTangneyJr",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Phare+de+Cape+Neddick+Maine&form=hpcapt&filters=HpDate%3a%2220261221_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_HolidayNeddick%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "灯塔",
+   "雪",
+   "夜景",
+   "礁石",
+   "海岸",
+   "小屋",
+   "圣诞彩灯",
+   "冬季",
+   "大海",
+   "岛屿"
+  ]
  }
 ]

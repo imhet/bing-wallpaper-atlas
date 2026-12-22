@@ -15044,5 +15044,48 @@
    "夕阳",
    "冬季"
   ]
+ },
+ {
+  "id": "ja-jp-2026-12-21",
+  "market": "ja-jp",
+  "date": "2026-12-21",
+  "urlbase": "/th?id=OHR.HolidayNeddick_JA-JP6725330333",
+  "imageKey": "HolidayNeddick",
+  "title": "灯台を彩るクリスマスの光",
+  "desc": ": クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)",
+  "location": [
+   ": クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ"
+  ],
+  "region": null,
+  "photographer": "DenisTangneyJr",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E3%83%8A%E3%83%96%E3%83%AB%E7%81%AF%E5%8F%B0+%E3%83%A1%E3%82%A4%E3%83%B3%E5%B7%9E&form=hpcapt&filters=HpDate%3a%2220261221_1500%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_HolidayNeddick%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "美国",
+   "usa",
+   "united states",
+   "america",
+   "美國",
+   "アメリカ"
+  ],
+  "content_tags": [
+   "灯塔",
+   "雪",
+   "夜景",
+   "礁石",
+   "海岸",
+   "小屋",
+   "圣诞彩灯",
+   "冬季",
+   "大海",
+   "岛屿"
+  ]
  }
 ]
