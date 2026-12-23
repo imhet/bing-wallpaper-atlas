@@ -15893,5 +15893,54 @@
    "夕阳",
    "冬季"
   ]
+ },
+ {
+  "id": "zh-cn-2026-12-22",
+  "market": "zh-cn",
+  "date": "2026-12-22",
+  "urlbase": "/th?id=OHR.EdinburghHoliday_ZH-CN6209444620",
+  "imageKey": "EdinburghHoliday",
+  "title": "披上璀璨灯饰",
+  "desc": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)",
+  "location": [
+   "穹顶餐厅",
+   "爱丁堡",
+   "苏格兰"
+  ],
+  "region": "英国",
+  "photographer": "Chris Mitchell Photography",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E7%A9%B9%E9%A1%B6+%E7%88%B1%E4%B8%81%E5%A0%A1+%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_EdinburghHoliday%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "爱丁堡",
+   "edinburgh",
+   "愛丁堡",
+   "苏格兰",
+   "scotland",
+   "scottish",
+   "蘇格蘭"
+  ],
+  "content_tags": [
+   "剧院",
+   "欧式建筑",
+   "夜景",
+   "圣诞彩灯",
+   "螺旋灯饰",
+   "廊柱",
+   "三角楣饰",
+   "浮雕",
+   "圣诞花环",
+   "圣诞树",
+   "拱形窗",
+   "街灯",
+   "节日装饰"
+  ]
  }
 ]

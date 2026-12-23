@@ -14917,5 +14917,49 @@
    "大海",
    "岛屿"
   ]
+ },
+ {
+  "id": "de-de-2026-12-22",
+  "market": "de-de",
+  "date": "2026-12-22",
+  "urlbase": "/th?id=OHR.EdinburghHoliday_DE-DE0359548156",
+  "imageKey": "EdinburghHoliday",
+  "title": "In Licht gehüllt",
+  "desc": "Das Restaurant „The Dome“ in Edinburgh, Schottland (© Chris Mitchell Photography/Getty Images)",
+  "location": [
+   "Das Restaurant „The Dome“ in Edinburgh",
+   "Schottland"
+  ],
+  "region": null,
+  "photographer": "Chris Mitchell Photography",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=The+Dome+Restaurant+in+Edinburgh+zu+Weihnachten&form=hpcapt&filters=HpDate%3a%2220261222_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_EdinburghHoliday%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [
+   "爱丁堡",
+   "edinburgh",
+   "愛丁堡"
+  ],
+  "content_tags": [
+   "剧院",
+   "欧式建筑",
+   "夜景",
+   "圣诞彩灯",
+   "螺旋灯饰",
+   "廊柱",
+   "三角楣饰",
+   "浮雕",
+   "圣诞花环",
+   "圣诞树",
+   "拱形窗",
+   "街灯",
+   "节日装饰"
+  ]
  }
 ]

@@ -14540,5 +14540,45 @@
    "大海",
    "岛屿"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-22",
+  "market": "fr-fr",
+  "date": "2026-12-22",
+  "urlbase": "/th?id=OHR.EdinburghHoliday_FR-FR6918707150",
+  "imageKey": "EdinburghHoliday",
+  "title": "Enveloppé de lumières",
+  "desc": "Restaurant The Dome à Édimbourg, Écosse (© Chris Mitchell Photography/Getty Images)",
+  "location": [
+   "Restaurant The Dome à Édimbourg",
+   "Écosse"
+  ],
+  "region": null,
+  "photographer": "Chris Mitchell Photography",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=the+dome+%C3%A9dinbourg+no%C3%ABl&form=hpcapt&filters=HpDate%3a%2220261222_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_EdinburghHoliday%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "剧院",
+   "欧式建筑",
+   "夜景",
+   "圣诞彩灯",
+   "螺旋灯饰",
+   "廊柱",
+   "三角楣饰",
+   "浮雕",
+   "圣诞花环",
+   "圣诞树",
+   "拱形窗",
+   "街灯",
+   "节日装饰"
+  ]
  }
 ]
