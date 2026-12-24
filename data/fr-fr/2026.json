@@ -14580,5 +14580,44 @@
    "街灯",
    "节日装饰"
   ]
+ },
+ {
+  "id": "fr-fr-2026-12-23",
+  "market": "fr-fr",
+  "date": "2026-12-23",
+  "urlbase": "/th?id=OHR.SantaStockings_FR-FR7903278032",
+  "imageKey": "SantaStockings",
+  "title": "La nuit la plus longue",
+  "desc": "Boules à neige sur un marché de Noël à Salzbourg, Autriche (© George Pachantouris/Getty Images)",
+  "location": [
+   "Boules à neige sur un marché de Noël à Salzbourg",
+   "Autriche"
+  ],
+  "region": null,
+  "photographer": "George Pachantouris",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=R%C3%A9veillon+de+No%C3%ABl&form=hpcapt&filters=HpDate%3a%2220261223_2300%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261223_SantaStockings%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "水晶球",
+   "雪花玻璃球",
+   "圣诞老人",
+   "壁炉",
+   "圣诞树",
+   "圣诞装饰",
+   "圣诞礼物",
+   "圣诞袜",
+   "玩偶",
+   "摆件",
+   "装饰品",
+   "节日小屋模型"
+  ]
  }
 ]
