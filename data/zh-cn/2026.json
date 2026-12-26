@@ -16032,5 +16032,48 @@
    "冬季",
    "树"
   ]
+ },
+ {
+  "id": "zh-cn-2026-12-25",
+  "market": "zh-cn",
+  "date": "2026-12-25",
+  "urlbase": "/th?id=OHR.DerbyshireSnow_ZH-CN5725497492",
+  "imageKey": "DerbyshireSnow",
+  "title": "去户外透透气",
+  "desc": "峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)",
+  "location": [
+   "峰区国家公园",
+   "德比郡",
+   "英格兰"
+  ],
+  "region": "英国",
+  "photographer": "Pete Rowbottom",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=%E8%8B%B1%E6%A0%BC%E5%85%B0%E5%B3%B0%E5%8C%BA%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261225_DerbyshireSnow%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "雪原",
+   "丘陵",
+   "蜿蜒公路",
+   "公路",
+   "积雪",
+   "冬季",
+   "田野",
+   "干石墙",
+   "山谷",
+   "晚霞",
+   "山脉",
+   "树木",
+   "夕照",
+   "农舍",
+   "航拍"
+  ]
  }
 ]

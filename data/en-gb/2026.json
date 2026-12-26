@@ -15703,5 +15703,47 @@
    "冬季",
    "树"
   ]
+ },
+ {
+  "id": "en-gb-2026-12-26",
+  "market": "en-gb",
+  "date": "2026-12-26",
+  "urlbase": "/th?id=OHR.DerbyshireSnow_EN-GB3903921341",
+  "imageKey": "DerbyshireSnow",
+  "title": "A breath of fresh air",
+  "desc": "Peak District National Park, Derbyshire (© Pete Rowbottom/Getty Images)",
+  "location": [
+   "Peak District National Park",
+   "Derbyshire"
+  ],
+  "region": null,
+  "photographer": "Pete Rowbottom",
+  "gallery": "Getty Images",
+  "copyrightlink": "https://www.bing.com/search?q=Boxing+Day&form=hpcapt&filters=HpDate%3a%2220261226_0000%22",
+  "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_DerbyshireSnow%22&FORM=HPQUIZ",
+  "resolutions": {
+   "uhd": true,
+   "fhd": true,
+   "hd": true,
+   "thumb": true
+  },
+  "tags": [],
+  "content_tags": [
+   "雪原",
+   "丘陵",
+   "蜿蜒公路",
+   "公路",
+   "积雪",
+   "冬季",
+   "田野",
+   "干石墙",
+   "山谷",
+   "晚霞",
+   "山脉",
+   "树木",
+   "夕照",
+   "农舍",
+   "航拍"
+  ]
  }
 ]
